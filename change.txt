@@ -1,0 +1,9 @@
+make this app in react for SPA
+
+header sticky
+
+typing animation resource
+https://blog.logrocket.com/5-ways-implement-typing-animation-react/
+
+sample portfolio:
+mustafa-portfolio.vercel.app/
